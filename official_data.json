@@ -8,11 +8,6 @@
   },
   "reports": [
     {
-      "time": "NTN24",
-      "message": "Funvisis registró tres temblores en Venezuela con epicentros en los estados Zulia y Nueva Esparta",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQmVMQjI3S3FVWFF3RTB5WExqaFdNZFRiTGZ2LVZQQzNoUTdoME5WR0ZDdWF4SXZsMzkwTGtiOWlmbmRYRTBLMU96amtSSEdtcjhxMWVWQU82WkFQa181NHptVWtBTmRuSmxRREt6OVlZQTJhdHRpVWpNdEJuaHFfNHgtajMxMms5cjVSWHYxeHZZRHRLal9DT3k3QlB4Ylc5VUZXb1R5aUJGLVNQc3U5Y3BFZkY2Q2o5NWphNFFWVVNqcjMtS240Y1RZQ3lDQUh0STZTNnFOOVJMWmhVXzlR?oc=5"
-    },
-    {
       "time": "Instagram",
       "message": "Funvisis reporta dos movimientos telúricos este 1 de diciembre en Güiria y La Guaira Autoridades de la Fundación Venezolana de Investigaciones Sismológicas (Funvisis), reportaron a través de sus redes sociales dos movimientos telúricos de baja intensida",
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oMWJhcVJBTHlyVjRXTTJTTzBnNE9xQjVKaVFJdmxMMi1YVWpIQVBrcGY5TE5IaTFvcDRsRUUyRHJVM1lVSmVSR3JLaWc0bjdyT3c?oc=5"
@@ -23,14 +18,14 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEFvQkxuRktlRGhqUUIxY3RIQmJDUnZkdUpXZUIyaFdoRGo3bzVWRW10XzRSbno2QXBEZElhUkF5eU1BWG5YOXpUQU8xdzA2YWt2d0piYWhKWHlWNTVJNHU0M0VLRW9fVW1UZWRQVk1EZFVYWXdhVDRzWkF2bnNORnBMVmdoTGVYTUJfamVxcWdkMGNfZXVPbnI4WnRTLWEyRWRxRXY4V01oZXlNdkE?oc=5"
     },
     {
-      "time": "AlbertoNews",
-      "message": "Funvisis reporta sismo de magnitud 3.5 en Venezuela este sábado",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb1NXR0drNXBiSWtuN2lDVjhrenI4dVRjQ1VjZHVYMndfbWJ4Vk9RWHRLa3JSWDBzQXNLamF6WGNfTEJELTBuc1p3TXFfMGNDUF8xcGw3bXUzT0tfajk1bG0yV0hkaEc3eERsWVp5MHozc2dSVldqaGZOYzcwMF9LNDV2VmhBTzlhdFJWZVFNSXBWWUs2b0JaS2YySDNxNHh4?oc=5"
-    },
-    {
       "time": "Facebook",
       "message": "Los terremotos en Venezuela fueron devastadores 👉 https://bbc.in/4fnx9SL",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYkdRdnBwb1A0a2l6MkN3Ukl3bmhfMFJUeDVCLXFYOG5YT1VXTVN4TllMOVJfdWhQNTB2S05wdjJpR2xDWDJsRFVfMDVXR0VLUzJCTGJUaTdleDg1Njd4Nm10MTBscllNd3VwRnJ6WHNkU0tTdWFwY1p6bXd2UzJ2LTlXblp0NExnN3J5UE1Fc1F1dzdwREV1QWdlXzBnRE5LN3dxa1RLWERMQldrZlE?oc=5"
+    },
+    {
+      "time": "AlbertoNews",
+      "message": "Funvisis reporta sismo de magnitud 3.5 en Venezuela este sábado",
+      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb1NXR0drNXBiSWtuN2lDVjhrenI4dVRjQ1VjZHVYMndfbWJ4Vk9RWHRLa3JSWDBzQXNLamF6WGNfTEJELTBuc1p3TXFfMGNDUF8xcGw3bXUzT0tfajk1bG0yV0hkaEc3eERsWVp5MHozc2dSVldqaGZOYzcwMF9LNDV2VmhBTzlhdFJWZVFNSXBWWUs2b0JaS2YySDNxNHh4?oc=5"
     },
     {
       "time": "Informe Aéreo Noticias",
@@ -43,19 +38,24 @@
       "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRmdLSF9Zc0s2MHR1S3hUbW5KeHV1Y0prWlVDUjhKTXh5R0Q1WmFCYkNiRl9TV3BPanluN3FfbjhSYWd4M293OXF1ZTlUaEI5TE5NZ0hPYk52ajNEZjRXZzNwb2JtYnp6dUI5MDNEMDVHNHMzRkt2Tmpkc1lzREZpYUU3U1poNXBhQ1hmYjBtSy1MVkNmNUxIS0RZSFVPTUJTT0JrM21ueW1wSGRJaWQ4OHVBUVFaSGE1Mnh0cTlHRjRPUlV5aGdOZzVwdVkyZnVLLXpZczZMMHVTYnJjdEhYXzNhTDZUc1RHNUgwTGVGYnZ1Rzk4ZXZEekRWb3FOZ9IBmAJBVV95cUxOTE9MZTBPM0pWeUs2Yy1PV3JVX2RaYVZFZlZ2US1USTZOM2pQN3hTYWNzV3J6X215djQyX1FDaVJTTlNQWVpHTWpETl9XcExCWUc3Mm9uQ01kVjN6Q240eVQ0WnJjYzVDeVFxZlEtUnBUc1VLcjBGSDZjZmJCREZ4akJibXVOa3l1ZEMyandvVXIwSkFtSTZpOFZSOFlWSG5HeXBBTXNhOEM0bFNkSzZaMUxWUlhiX2xBaDJHMnkwbEFQbUtqUTVPWmNqcnJHSlIyUVYtdHdkWi1hNDhNVzY0SlNRNmk3dkJ1M1VPMGpKM1A0Ry1waWctMkswaHJhdldSVFpWRFc3WUFpd3dySXhQRGYweXRKcnQw?oc=5"
     },
     {
-      "time": "El Comercio Perú",
-      "message": "Temblor en Venezuela: últimos sismos reportados este lunes 7 de diciembre",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNRDFlR2RRTlFYZnd2d0dSSThwejJlVVdqb29sNFRyc19wOUNyb2pGVHdIdjBBbl9qTXptY0FjWWN2ZEh2cEl0MTdQdElfNDBUWDBTNG0wWGZRREtra21CdlRRREljWUtocnFlNUN4OUJZV3AyRHVhcjlMVGh3Ul9Vb1lpTDVMbFVRQW1NTFgxX0ZUYTRrVF92cko1Wm1mU3ppMDNYbk00cmlQN2dJdTZvSUhWQ3o0Y2NfLXVQZTJmSnBQRVUzeXVQM1J0aEY5R3RRTFVjdXdRUVEzQnRna3FtRTNWeXlwXzBidHdYOTRUWU5xWVMwZHlkcFpJQnpncUVqSC1pRzl2VUs2bko1MVNXLVJkaHVuR29hRkh6QTF0RzZxN1daUWNRWExyR0gyOFJCbWsyRmhHUlJ1ZDdlMmNiOVFHUVRzR19nSE45a3JHYmM3UVBf0gHoAkFVX3lxTE45SDE2RU5YSV9lWXBvelREWHphOHFKMEZidmlwcGI1R19sRjV0WjF2X1pFczRpdkdZeDkweTlqbWpXVFYtNGpIWGlUWDVZWlBKTVc5MGdEYlhCekluWGFLTHA4d2xMakUydEExYU5ibjh6R2x1OGhESGNwZXhaTmtIWEVsUE9BeW1yZkR2VktVd2NFOFJZUGtFaDdaNUxoMjZUVXNPRmtKUXh4MUkza0FMU1pVTmpoZDY2YU1VbHhvalRPbnN6Nk1tOVJ4SnA1U1EzRDg3bFJJZmduWHYzVG5DTnlnbDc5ZnJxZHFaUkVTVnhRODNjaXBtZWJSVGVMb0sxQ0lMVkdKNGcxVW5FMGZqS3k0TzAxS090TFpSYVRGcHJ6WEp5b09ROHhpZ0JTWjUzVnYzZWU5NC12ZVk5V2VpZWwwQ0RzcEllZTJMTDlMNVBrLU1VdEExWElNLU50d3d2ellDUHRTUg?oc=5"
+      "time": "Amnesty International",
+      "message": "Venezuela: A tres meses del doble terremoto sigue ausente una respuesta centrada en derechos humanos",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ2RpV21tNExhYV9JYzVLQ2xIVzNyWmViemI0RGFkWDBTem5zaXdXTXE1cTJBQlRvdi1sZXpQTGVvVzdYdlNZRWV0YzBmUFJ6STBVQk5STG1wUE1FeUN1UDQxT2hzbll3WWpkUWh3VWVHUGhHQjZBZml4dlhwcU1GVnR0N2htM0lqenZGVkRFVFdOOHpuMVlOUHF3cTR6NmNpeE9RRFItNU9EZXNzcngwWTMtUk9Lb1hwRUd1bGNyd3dWM2hNUWIxSVFOVEUtX3d6UmpZTzZodDZwSEhSXzg3bQ?oc=5"
     },
     {
-      "time": "Diario Primicia",
-      "message": "Funvisis reportó sismo de magnitud 3.5 al este de Puerto Píritu",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPaEZtTWxpU2EwR1VpV3UxZ1lxVS13NndwSDRIM0ExR0Etck16QmxuNDRBdkRjajNIem1mX3lWM3UxUi1MTkxJUGZmbWxRV2RTd1Q2VzlNVlYwV3hjRXN3Z0h6cks3TUdpQnQyT1JoZEFFRm43eHVLbXR5bTJhSjhUZnVpdVk5czZnTmc?oc=5"
+      "time": "ReliefWeb",
+      "message": "Terremotos en Venezuela: Reporte de situación #34 (27 de agosto de 2026, Hora: 5:00 pm)",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb1FNck5GSXhhdWlNbkVERTJiYXZ5WFBsSmJub29GNC1LMDJXeVJsUmVucWhmUEJXRUZuOUY0MjdnWnZvZmFMQW1nbTV0RTF0dTVkWGh4WU9PX3pJNzVUNnY2bEM1SENHb2R2X1pTZ2txQXFwTEprQVB5Y3hQbEZfUWhJbTJYNkRBMzRvcG01Z2NBeDZKV1IwYnlNUVZaMnpNbnZaRjY5UC1fVlFzQ0QtVFhLNG8wYkJkTk5Rbk51dlZCQkhGSjBRM1E5d0Jjem5wMlVZU0xR?oc=5"
     },
     {
-      "time": "El Impulso",
-      "message": "Funvisis registró dos sismos en Venezuela durante la madrugada: Magnitudes de 4,1 en Falcón y 3,2 en Mérida #22Nov",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOODMzZlFGOGlfMUpkZEdnUDYxZzdiaEJjZVdaMGtmejdTSnFPdVVQUkVuek1xRkFMVkk4U3FaRkV3aFdsaHQydHM3a1BqeWRJb0psRDZJdllUMXZxSnM3N1hfd2hyUE9LX1p4bFFxb3ZEcVFKb2ttY3hobTNaaXRaUExkWVJmM2g4bW1NekRJTzlTd3Q1UW1BWHBmSURfRjVFVTZXZW9Gd2Nra1NGUmlVZ2ppN01FaUo4V0NZdUhWUFBLNV8tbkVqRGtaTGlQdEJTUWE2M1VYRmRhXzNuWG14RHZB?oc=5"
+      "time": "ReliefWeb",
+      "message": "Terremotos en Venezuela: Reporte de situación #32 (07 de agosto de 2026, Hora: 02:00 pm)",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUUNfNXVfMnliOWZzbjlKV2VUMERhWC1FZVNIWVpsajZFd19sOHlDWlpxR09GRFY4X2tRUDhsOHROSmJOcHlYWk1KblJObnlWd3VqQTdQUi1ZUFlJcERUTTdLelFjMXZYZlF0NXpxaXB1T2o2Y1cyaTdLejgyekhTbzBTWW9sdnVvSzJpOW1nQ2VaQ09FTTUtUWpaYURXRjRRSy1mdGxUV1lueW1JQUFlVE1ZM1BfY3k0ZnROek5QYV9TTk9pbXZZalQ0ZnZYZjVsdUdKVVA5TQ?oc=5"
+    },
+    {
+      "time": "Instagram",
+      "message": "Funvisis reporta sismo de magnitud 2.9 al norte de Macuro La Fundación Venezolana de Investigaciones Sismológicas (Funvisis), reportó a través de redes sociales, un sismo de magnitud 2.9 al norte de Macuro, estado Sucre. Descubre mucho más en nuestr",
+      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFB5RjQtQjlEZDRDU2JRMWZ3d0ZOLWZfOHdUS05TRnpqbEFQdkNZUVRfMS1qcUFjUFFmT0xnREp5QkUwdEJCeG5lWU9NUWtjUFRZVnc?oc=5"
     }
   ]
 }
