@@ -8,9 +8,14 @@
   },
   "reports": [
     {
-      "time": "El Nacional",
-      "message": "Sismo de magnitud 3.5 se registró en Venezuela este sábado, según Funvisis",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEFvQkxuRktlRGhqUUIxY3RIQmJDUnZkdUpXZUIyaFdoRGo3bzVWRW10XzRSbno2QXBEZElhUkF5eU1BWG5YOXpUQU8xdzA2YWt2d0piYWhKWHlWNTVJNHU0M0VLRW9fVW1UZWRQVk1EZFVYWXdhVDRzWkF2bnNORnBMVmdoTGVYTUJfamVxcWdkMGNfZXVPbnI4WnRTLWEyRWRxRXY4V01oZXlNdkE?oc=5"
+      "time": "RPP Noticias",
+      "message": "Un sismo de magnitud 4.6 remeció las costas de Venezuela este miércoles",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNdVFkNElqc2tuWnRSdnVVemhiekR2cTVaTU1DRVAxdkc4c0lxdlA1aGp0OUJObE14Rk1Td0NXNVhZX0ZBMnNpYUhXenlGMExkejZjVkN5RWktQXBRQVcxal9tUldKZ2RLQmR0U25FMXBiWHI1NTZaNUVzcklOWWF5bDJtODZobnVjUVFndHdPcjFrdFJ2cjVad1E5VmttZlpEUjVEUVc4NXEwVmgwSWU4VVdoTXU5bDhlZXd5YkZJOGtZa1RzOHpn?oc=5"
+    },
+    {
+      "time": "Facebook",
+      "message": "🔴🔵 Un sismo de magnitud 4.6 remeció las costas de Venezuela durante la madrugada de este miércoles 9 de diciembre. Según el Servicio Geológico de Estados Unidos, el epicentro se ubicó cerca de la ciudad de Güiria, en el mar. Funvisis también reportó el movimiento telúrico, aunque registró una magnitud de 3.9. Hasta el momento, no se han informado daños materiales ni víctimas.\n\nMás información en: https://www.exitosanoticias.pe",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPQlFhNGNYS0xfeXlBVDRrakhOV1BhemNNX29VZWFROEFybm1zY3FJYnF2cC05QnJZZExNVktpTDMzZFdndXFNWTllcW9zOW10RHpuM1lmbGxnSGVHX1ZGaERNNXN6bEl6RHJwSGk3VHFVM2Mzb09EWWg5eGdPYU5GSEV0eFQ0aHA1MzkxeWpWR3hwS0JYNl9FX1JEWHBDRmk4OUpZSWtTWG9xM0pYdzAwWmQ2UXk4MTBoenB5WVpMR3VHTHdTUDhaa0ZMWEU5djZhbFJuWEJreU1Hb3cwekR5TWttOA?oc=5"
     },
     {
       "time": "Instagram",
@@ -18,9 +23,19 @@
       "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oMWJhcVJBTHlyVjRXTTJTTzBnNE9xQjVKaVFJdmxMMi1YVWpIQVBrcGY5TE5IaTFvcDRsRUUyRHJVM1lVSmVSR3JLaWc0bjdyT3c?oc=5"
     },
     {
+      "time": "El Nacional",
+      "message": "Sismo de magnitud 3.5 se registró en Venezuela este sábado, según Funvisis",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNaEFvQkxuRktlRGhqUUIxY3RIQmJDUnZkdUpXZUIyaFdoRGo3bzVWRW10XzRSbno2QXBEZElhUkF5eU1BWG5YOXpUQU8xdzA2YWt2d0piYWhKWHlWNTVJNHU0M0VLRW9fVW1UZWRQVk1EZFVYWXdhVDRzWkF2bnNORnBMVmdoTGVYTUJfamVxcWdkMGNfZXVPbnI4WnRTLWEyRWRxRXY4V01oZXlNdkE?oc=5"
+    },
+    {
       "time": "AlbertoNews",
       "message": "Funvisis reporta sismo de magnitud 3.5 en Venezuela este sábado",
       "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOb1NXR0drNXBiSWtuN2lDVjhrenI4dVRjQ1VjZHVYMndfbWJ4Vk9RWHRLa3JSWDBzQXNLamF6WGNfTEJELTBuc1p3TXFfMGNDUF8xcGw3bXUzT0tfajk1bG0yV0hkaEc3eERsWVp5MHozc2dSVldqaGZOYzcwMF9LNDV2VmhBTzlhdFJWZVFNSXBWWUs2b0JaS2YySDNxNHh4?oc=5"
+    },
+    {
+      "time": "NTN24",
+      "message": "Funvisis registró tres temblores en Venezuela con epicentros en los estados Zulia y Nueva Esparta",
+      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPQmVMQjI3S3FVWFF3RTB5WExqaFdNZFRiTGZ2LVZQQzNoUTdoME5WR0ZDdWF4SXZsMzkwTGtiOWlmbmRYRTBLMU96amtSSEdtcjhxMWVWQU82WkFQa181NHptVWtBTmRuSmxRREt6OVlZQTJhdHRpVWpNdEJuaHFfNHgtajMxMms5cjVSWHYxeHZZRHRLal9DT3k3QlB4Ylc5VUZXb1R5aUJGLVNQc3U5Y3BFZkY2Q2o5NWphNFFWVVNqcjMtS240Y1RZQ3lDQUh0STZTNnFOOVJMWmhVXzlR0gHfAUFVX3lxTFBkclUzaVJNMHhIZGF5UVVMdVBIR3R0TFNJWWR5VHZReEdaY3JSdFdlTWllWWNieUVlbmpXZlRZcDZPS21rWnE3UGxJQ2JnVHdfeUVrS081bEd1UzEzbFNGakZkSDVWc3BEUnhmQ1RmVXdsS1dCc0ZGRU9tSDE1NXRKTlBRZTVqM0RkR0UtczhHcGdjdUVGYVVwdl9NY1IwUl9HTjlRc1pYbE9YbTQ1Wm1DeHVIeUNXVzZ5VXR2ME82M0NaUTYwZkh4ZGZCLUtWOVZUd0F6TTVqM2NaZlpDdDA?oc=5"
     },
     {
       "time": "Facebook",
@@ -28,9 +43,9 @@
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQYkdRdnBwb1A0a2l6MkN3Ukl3bmhfMFJUeDVCLXFYOG5YT1VXTVN4TllMOVJfdWhQNTB2S05wdjJpR2xDWDJsRFVfMDVXR0VLUzJCTGJUaTdleDg1Njd4Nm10MTBscllNd3VwRnJ6WHNkU0tTdWFwY1p6bXd2UzJ2LTlXblp0NExnN3J5UE1Fc1F1dzdwREV1QWdlXzBnRE5LN3dxa1RLWERMQldrZlE?oc=5"
     },
     {
-      "time": "El diario de los lectores influyentes",
-      "message": "Esto pasó en 2026: Terremotos en Venezuela dejaron saldo de USD 19 millones y una década de reconstrucción - El Nacional",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOE90UVJqOWpsQ25OaDFNYmhjN3drQ3BsVVlhM3otSGdSMmVZalZkcmtHRFdWOUdOcTFDVHdsZXQ4OUhoelJfZzFEQ3pNX1NiZUdvcFNYWkdXRkFZNG4tRkYtOHgycmE4dE9Jckx0b2tkOFctamtwVTVsR2lyVEFyWXZiNGpLR2R3NmdfaEgtRmhjQkZMS1ZCbWc0eVVYMjdpOEVNNWplcHJmUWdoQ0VrUTZpVkVjV3V5ck9iMUNaaWRlbzhHRE1TcWRyZ9IB0AFBVV95cUxNRzR0YlY0a2dNaVlJcFJaZjNtZV9haW1yVHdmeFlBeVdVV29taTBWUmFmUXZIYjNiZTloczhzWlB0bDMxdFR4VDMyNEl6Yk02UDRFNF9NaUl0NlhZNlBheFduMktvTzBKQ1I0RC1LRDFGczRIYzczS0tCaVhJbFBLY2NRdDlwNjFhb3VfSTZ2RXhRNlIzZUFNOWVTTWRSMU9McmhwZC1ocTZZdTBabEJ5TEh6Vy1xV21QNG9NeHpwZ3NNNXVKOUVxZDV4QWNaVFAy?oc=5"
+      "time": "Infobae",
+      "message": "El cálculo científico que demostró la violencia del terremoto en Venezuela en 2026: así se midió la catástrofe",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRmdLSF9Zc0s2MHR1S3hUbW5KeHV1Y0prWlVDUjhKTXh5R0Q1WmFCYkNiRl9TV3BPanluN3FfbjhSYWd4M293OXF1ZTlUaEI5TE5NZ0hPYk52ajNEZjRXZzNwb2JtYnp6dUI5MDNEMDVHNHMzRkt2Tmpkc1lzREZpYUU3U1poNXBhQ1hmYjBtSy1MVkNmNUxIS0RZSFVPTUJTT0JrM21ueW1wSGRJaWQ4OHVBUVFaSGE1Mnh0cTlHRjRPUlV5aGdOZzVwdVkyZnVLLXpZczZMMHVTYnJjdEhYXzNhTDZUc1RHNUgwTGVGYnZ1Rzk4ZXZEekRWb3FOZ9IBmAJBVV95cUxOTE9MZTBPM0pWeUs2Yy1PV3JVX2RaYVZFZlZ2US1USTZOM2pQN3hTYWNzV3J6X215djQyX1FDaVJTTlNQWVpHTWpETl9XcExCWUc3Mm9uQ01kVjN6Q240eVQ0WnJjYzVDeVFxZlEtUnBUc1VLcjBGSDZjZmJCREZ4akJibXVOa3l1ZEMyandvVXIwSkFtSTZpOFZSOFlWSG5HeXBBTXNhOEM0bFNkSzZaMUxWUlhiX2xBaDJHMnkwbEFQbUtqUTVPWmNqcnJHSlIyUVYtdHdkWi1hNDhNVzY0SlNRNmk3dkJ1M1VPMGpKM1A0Ry1waWctMkswaHJhdldSVFpWRFc3WUFpd3dySXhQRGYweXRKcnQw?oc=5"
     },
     {
       "time": "Informe Aéreo Noticias",
@@ -38,24 +53,9 @@
       "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPamdxek5TY0xwRjR2SUJ1dUk5Vy1ieGg1cmJQaEwyUUFCS210Z3RHZnhzak1ROThYOHdWRXFmVUdXY1hReGFqNmlXX3ZJYnAtSWJvUEV4RUtnWTVRNGNZREhNaWJqSkRQdGZZaVVpTFRpaWkwazdMT3hSZnRuOGV2a2cwaGNqSHR5dHNwazRfeWJlTHZvMGZWTkNGQzlVTkhpTVN0VTR0QQ?oc=5"
     },
     {
-      "time": "Infobae",
-      "message": "El cálculo científico que demostró la violencia del terremoto en Venezuela en 2026: así se midió la catástrofe",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxPRmdLSF9Zc0s2MHR1S3hUbW5KeHV1Y0prWlVDUjhKTXh5R0Q1WmFCYkNiRl9TV3BPanluN3FfbjhSYWd4M293OXF1ZTlUaEI5TE5NZ0hPYk52ajNEZjRXZzNwb2JtYnp6dUI5MDNEMDVHNHMzRkt2Tmpkc1lzREZpYUU3U1poNXBhQ1hmYjBtSy1MVkNmNUxIS0RZSFVPTUJTT0JrM21ueW1wSGRJaWQ4OHVBUVFaSGE1Mnh0cTlHRjRPUlV5aGdOZzVwdVkyZnVLLXpZczZMMHVTYnJjdEhYXzNhTDZUc1RHNUgwTGVGYnZ1Rzk4ZXZEekRWb3FOZ9IBmAJBVV95cUxOTE9MZTBPM0pWeUs2Yy1PV3JVX2RaYVZFZlZ2US1USTZOM2pQN3hTYWNzV3J6X215djQyX1FDaVJTTlNQWVpHTWpETl9XcExCWUc3Mm9uQ01kVjN6Q240eVQ0WnJjYzVDeVFxZlEtUnBUc1VLcjBGSDZjZmJCREZ4akJibXVOa3l1ZEMyandvVXIwSkFtSTZpOFZSOFlWSG5HeXBBTXNhOEM0bFNkSzZaMUxWUlhiX2xBaDJHMnkwbEFQbUtqUTVPWmNqcnJHSlIyUVYtdHdkWi1hNDhNVzY0SlNRNmk3dkJ1M1VPMGpKM1A0Ry1waWctMkswaHJhdldSVFpWRFc3WUFpd3dySXhQRGYweXRKcnQw?oc=5"
-    },
-    {
-      "time": "El Impulso",
-      "message": "Funvisis registró dos sismos en Venezuela durante la madrugada: Magnitudes de 4,1 en Falcón y 3,2 en Mérida #22Nov",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOODMzZlFGOGlfMUpkZEdnUDYxZzdiaEJjZVdaMGtmejdTSnFPdVVQUkVuek1xRkFMVkk4U3FaRkV3aFdsaHQydHM3a1BqeWRJb0psRDZJdllUMXZxSnM3N1hfd2hyUE9LX1p4bFFxb3ZEcVFKb2ttY3hobTNaaXRaUExkWVJmM2g4bW1NekRJTzlTd3Q1UW1BWHBmSURfRjVFVTZXZW9Gd2Nra1NGUmlVZ2ppN01FaUo4V0NZdUhWUFBLNV8tbkVqRGtaTGlQdEJTUWE2M1VYRmRhXzNuWG14RHZB?oc=5"
-    },
-    {
-      "time": "Amnesty International",
-      "message": "Venezuela: A tres meses del doble terremoto sigue ausente una respuesta centrada en derechos humanos",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOQ2RpV21tNExhYV9JYzVLQ2xIVzNyWmViemI0RGFkWDBTem5zaXdXTXE1cTJBQlRvdi1sZXpQTGVvVzdYdlNZRWV0YzBmUFJ6STBVQk5STG1wUE1FeUN1UDQxT2hzbll3WWpkUWh3VWVHUGhHQjZBZml4dlhwcU1GVnR0N2htM0lqenZGVkRFVFdOOHpuMVlOUHF3cTR6NmNpeE9RRFItNU9EZXNzcngwWTMtUk9Lb1hwRUd1bGNyd3dWM2hNUWIxSVFOVEUtX3d6UmpZTzZodDZwSEhSXzg3bQ?oc=5"
-    },
-    {
-      "time": "ReliefWeb",
-      "message": "Terremotos en Venezuela: Reporte de situación #34 (27 de agosto de 2026, Hora: 5:00 pm)",
-      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQb1FNck5GSXhhdWlNbkVERTJiYXZ5WFBsSmJub29GNC1LMDJXeVJsUmVucWhmUEJXRUZuOUY0MjdnWnZvZmFMQW1nbTV0RTF0dTVkWGh4WU9PX3pJNzVUNnY2bEM1SENHb2R2X1pTZ2txQXFwTEprQVB5Y3hQbEZfUWhJbTJYNkRBMzRvcG01Z2NBeDZKV1IwYnlNUVZaMnpNbnZaRjY5UC1fVlFzQ0QtVFhLNG8wYkJkTk5Rbk51dlZCQkhGSjBRM1E5d0Jjem5wMlVZU0xR?oc=5"
+      "time": "El diario de los lectores influyentes",
+      "message": "Esto pasó en 2026: Terremotos en Venezuela dejaron saldo de USD 19 millones y una década de reconstrucción - El Nacional",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOE90UVJqOWpsQ25OaDFNYmhjN3drQ3BsVVlhM3otSGdSMmVZalZkcmtHRFdWOUdOcTFDVHdsZXQ4OUhoelJfZzFEQ3pNX1NiZUdvcFNYWkdXRkFZNG4tRkYtOHgycmE4dE9Jckx0b2tkOFctamtwVTVsR2lyVEFyWXZiNGpLR2R3NmdfaEgtRmhjQkZMS1ZCbWc0eVVYMjdpOEVNNWplcHJmUWdoQ0VrUTZpVkVjV3V5ck9iMUNaaWRlbzhHRE1TcWRyZ9IB0AFBVV95cUxNRzR0YlY0a2dNaVlJcFJaZjNtZV9haW1yVHdmeFlBeVdVV29taTBWUmFmUXZIYjNiZTloczhzWlB0bDMxdFR4VDMyNEl6Yk02UDRFNF9NaUl0NlhZNlBheFduMktvTzBKQ1I0RC1LRDFGczRIYzczS0tCaVhJbFBLY2NRdDlwNjFhb3VfSTZ2RXhRNlIzZUFNOWVTTWRSMU9McmhwZC1ocTZZdTBabEJ5TEh6Vy1xV21QNG9NeHpwZ3NNNXVKOUVxZDV4QWNaVFAy?oc=5"
     }
   ]
 }
