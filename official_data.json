@@ -8,11 +8,6 @@
   },
   "reports": [
     {
-      "time": "Bloomberg Línea",
-      "message": "Stanford revela que el terremoto de Venezuela generó una de las tres sacudidas más intensas jamás documentadas",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdzM2dzZfNTNJcV9GQlZjQ3gza0UzX2czR2p3SzF3TGZlVTlSaDdpSzRlT1ZkZm5udVlrMnRmV293cWxzU2NydU5UTmRJOGNTQkRKQjk4ai12c1RfdDhsMzFLRTU2VzdzbmJ4TnJSQ3ZweW40VGZLUm9ncUxJR0lDTkJtOEdfcmRaajlXZHpGTDVhNkxXZ3dubzRjVG5NNjJUbUJfajJldklXZmF3SHZKVEZQM0hkX2xzcUwtd083cU5fdG1KNG82bEZidVNJXzFrYnBIOXI0WDBjdXMzSGxYeUNnblRISGQ3bFhaekw4OHdjalF5azBPUVNn0gGOAkFVX3lxTE5QSHVqb3c1TzdQdE02YVlGeDlpV1VsTm9DQXZDczZSQU5EZzRwUmFJa1dXYlBtSmxBQW56WWxOYXR5VEFyd2hoSW9aeHBJYXc0WTNJMldqaHR5WWZhcU1oLThQdUpjbGNtUnJoWTlrN2ZHLVh3TE4wLWdsUWtBOXh1YXJBS3lLdmU0SUxQeV9fTERPdk1kOGRGcXpvVjNfSDVzalJ6QjhzdFFGb2RfdElGQ0hIUUpIQ2MtdFJFUkl0YldJd2U5QTlNYjdsR3QzTlRXanJucW9YUFlEVWIwZEVDcm94TC1mRGlpdHNVYk53V0sxT1FyUzRkbW55Rm5tbmIxRS1ES0hZUUF6UDhhUQ?oc=5"
-    },
-    {
       "time": "EL PAÍS",
       "message": "Un nuevo temblor en Venezuela despierta el miedo de los terremotos de junio",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSV9tdnctbU03cUpCeWkyMVc2SUdKb1ZMbGRTYWpTRkhxYkp6UGczaVM1Z1VqcDN1X2Q5V1JJOWlZQ3R0SjEtbEVBWVlpZUw4QXlHbjNKNXBuXzA1ZWU2dGFhdWM1S0JwVEtWeFE4Y3NhYlVvbHd1RWFKbDNKWEZHclpQaGlMTWphbjdETU5NZC14LUVjYjlyeHdLckduX2syX0JvV19wY1RNUXF3QnNQVjNLYkpFVTA5b1HSAc4BQVVfeXFMT2dLNDJ5eVdRM0FtN25sSjdQbkhrTUJIblJZZEQxU1BBRjd1RG1HTGk4SG01cFBrdjh4d1dZdERESFh2ZGZ4R2psQ0Fqalg4UUtLcmk3ZktGQnBHU2VEZnFuX1lQQjlCVW9fdWRZSTNHeEFNbDd4YjMyVER6aXVHR253NXZxZ2tLTTVoQXFzZWN6V2V2a2xkZHJSaV92Z1VhN3ZYbjZ4TG1sRk52SjFSM3RYaElFMmFQZGNmYThwYVJsUU5uZzBGM3NDOHNoRWc?oc=5"
@@ -26,6 +21,11 @@
       "time": "DW.com",
       "message": "Sismo de poca profundidad genera pánico en la capital de Venezuela",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXlsQjl4N3U1eEhORjJzR3YwbnF1UTZpVy1iRUxQZ1FSa2M0ZXd1WV8xN1J1XzB4aVBQRksteENCVXo5b1Zua0w3emFBcjhoVGd1bEU1NWZ6MDJHdk9vQll5dFVOem96SDhfRUtNUzNjRkNvR2loSzE5ZnFZenJVcUlldmkwSWlyekVZOVl4OXcwZUJtQ0s1azRxR0RJU0doelHSAaIBQVVfeXFMTkJJTUIxTng5bHV4WldVLWlOOXhKcnZ3dHR5MGxTRkJjblhZZUZIMWRQOC1zN1FBR25hNDl5SEJCblQ2UV92SnV1SjBhOGZEWFAwc2NMZWtPRGhQenFlTHYzOXozTmR0dTg2UGJCRmVuM0I2TGJ4M2JQR1J2SHNyQ011Yi1WcGR1YXo5N18yeU1HM3VYWGtpckJMM2stbVNUVGxB?oc=5"
+    },
+    {
+      "time": "Bloomberg Línea",
+      "message": "Stanford revela que el terremoto de Venezuela generó una de las tres sacudidas más intensas jamás documentadas",
+      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPdzM2dzZfNTNJcV9GQlZjQ3gza0UzX2czR2p3SzF3TGZlVTlSaDdpSzRlT1ZkZm5udVlrMnRmV293cWxzU2NydU5UTmRJOGNTQkRKQjk4ai12c1RfdDhsMzFLRTU2VzdzbmJ4TnJSQ3ZweW40VGZLUm9ncUxJR0lDTkJtOEdfcmRaajlXZHpGTDVhNkxXZ3dubzRjVG5NNjJUbUJfajJldklXZmF3SHZKVEZQM0hkX2xzcUwtd083cU5fdG1KNG82bEZidVNJXzFrYnBIOXI0WDBjdXMzSGxYeUNnblRISGQ3bFhaekw4OHdjalF5azBPUVNn0gGOAkFVX3lxTE5QSHVqb3c1TzdQdE02YVlGeDlpV1VsTm9DQXZDczZSQU5EZzRwUmFJa1dXYlBtSmxBQW56WWxOYXR5VEFyd2hoSW9aeHBJYXc0WTNJMldqaHR5WWZhcU1oLThQdUpjbGNtUnJoWTlrN2ZHLVh3TE4wLWdsUWtBOXh1YXJBS3lLdmU0SUxQeV9fTERPdk1kOGRGcXpvVjNfSDVzalJ6QjhzdFFGb2RfdElGQ0hIUUpIQ2MtdFJFUkl0YldJd2U5QTlNYjdsR3QzTlRXanJucW9YUFlEVWIwZEVDcm94TC1mRGlpdHNVYk53V0sxT1FyUzRkbW55Rm5tbmIxRS1ES0hZUUF6UDhhUQ?oc=5"
     },
     {
       "time": "El Diario Venezuela",
@@ -43,9 +43,9 @@
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcklUM1dtOWlyTHhhRHZIbmphQjllcjVrUk9YTEVXTGo1bGl0eHNTenc1TFpONWlDdTFlRnpEMXd4SlF4MXNLR0RPbm1iTXV4MlNodlI0U19jV0lXLUstMllJQ1JBbXJmN253R0dPYi16S3ZhSl9rZzZwTHlUZ3ViOFRiU28zci1TODItY2lCV1BEN096OExodXVSaG1TQnRaOU9Xb2g5eWRWOWNFeXVUajJRMXJfR0xUTUhKMHVvRm11SWNDRzZXbEk5aU8?oc=5"
     },
     {
-      "time": "Instagram",
-      "message": "Funvisis registra tres sismos de baja intensidad en los estados Sucre y Táchira La Fundación Venezolana de Investigaciones Sismológicas (Funvisis) reportó tres sismos leves en los estados Sucre y Táchira, entre la noche del viernes 11 y la madrugada del s",
-      "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4yYzNYYndwTXhUNVN2bkZ5cENUdEdHU082WEFsaWVNb3hYUVpMVl9ER3N4NEVBMjQ1Y1lBSzBhSnp2bGFDTkswUVRsOWMzbDRuVXc?oc=5"
+      "time": "Univision",
+      "message": "Nuevo temblor en Venezuela: Reportan sismo de magnitud preliminar 4.3; se percibe en Caracas hoy",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPekttVEJZSUhsVnlJcEFROWZEeDJjcVRWUDk1SVVSb3d1c1BOdUVSTkdWS0xGRWRvLUFKbThBMmFQN0x3cDVXcU1hRGFjdDlDYlZ0NlEzMGpvRlRUNmhPbGV2MDdaN0Q5cEJDa0xldUYwbnlCSTgxenZXdmlSOEw3X2hZeUlzbTVUX1MxS2JRbHNaV1RPRFdaN2wxWmNtMkQ0a0VFSk5QLTgxcXVIR0Q3U25yUU12LWZEYVZaeEQxOFZXQQ?oc=5"
     },
     {
       "time": "NTN24",
@@ -53,9 +53,9 @@
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxOVDN5dl9mSTBlMTM4QlpVM2RFbHNoLURTYW12QWRoMVdxWnhnRzF0RkFpVGdxM25vNExweGN1SWtrcG96Rk8xMW53dWp3SEQzYklaclczQUNuS3VyeXlMaUpaRWFjYW5QcnVERVpVRm45UEYxczd5a3BsdTNhY1ZoZnNiWXNwRlJBVnpfRTllRTlTanNkT1Fsd3ItdUI0WW9kcnZSOUY2b3VXaVYzckp5WWVTa1pqblRzTlgtVG1VdnR3T3JwNkdyaUZSNlR3Sm0waFgyUGdnVFBJQdIB2gFBVV95cUxPUUpFVjBkdVlPSkh2dEI4Zmh5ZklGWWk4VWZOckNnVTVfZXhVWWZfOHRab2VhZXo4RmR4ODhUNHFlanFuSHBKM3FOLXE3UDEzNGpZVG1kcEMzWWVNM3RDZVA4a2EwOE1TMnd0NjlkaTdCQy1obmRreE96RkFyd1NleGNac1M0U0N0bjVmOF9mRG5lNHF1LUlrU0RUVURPd09xeHZMc2I0MXZtT2tocDJyaTNrUnljeW53WmJXeWR6TkdwWFhoNHdUa0ZOTktuSXJGX0loUm9GMFZiUQ?oc=5"
     },
     {
-      "time": "Univision",
-      "message": "Nuevo temblor en Venezuela: Reportan sismo de magnitud preliminar 4.3; se percibe en Caracas hoy",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPekttVEJZSUhsVnlJcEFROWZEeDJjcVRWUDk1SVVSb3d1c1BOdUVSTkdWS0xGRWRvLUFKbThBMmFQN0x3cDVXcU1hRGFjdDlDYlZ0NlEzMGpvRlRUNmhPbGV2MDdaN0Q5cEJDa0xldUYwbnlCSTgxenZXdmlSOEw3X2hZeUlzbTVUX1MxS2JRbHNaV1RPRFdaN2wxWmNtMkQ0a0VFSk5QLTgxcXVIR0Q3U25yUU12LWZEYVZaeEQxOFZXQQ?oc=5"
+      "time": "Telemundo",
+      "message": "Un sismo de magnitud 4.6 con epicentro cerca de Caracas sacude partes de Venezuela",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQUJKMlBkU2lScE1HcmtrU3FSZGRqUmdncWd1RXdUWGNNVWNsSHp1c0dQMWt3TjFTVWt5MnlQaUlGRDB3d0ZaaDZvMFlvYmxTa19Fcm5XdmxNYy1TVmpzdEF4SWpUT1d1LVAyZzFhZXJyeVVjdjZxYi1XQ05FQVJNTEFsZzM5R1BDeERzN0RKajZiY2Myb1VFTFZKTXNMbTh0WC1XVXg0cE9nZTVIR2U3bWxKT09ZNm9yZ1ZZcUFOOWZPa1hWdTBGTmk1WWZlTVFQNHl1c1lPQlktampCOFJwNFJ3UQ?oc=5"
     }
   ]
 }
