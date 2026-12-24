@@ -8,6 +8,16 @@
   },
   "reports": [
     {
+      "time": "El Nuevo Herald",
+      "message": "Doble sismo de junio en Venezuela dejó 34,800 muertos, según estudio",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQSDVNMTd4SmdiU1k5X05MSWFrb1oxcEVpdVZ4NlItVnBKbUNad0cxLUtnZmphckhaMjJaVDFpVHZybkdhZHdqZVZMSTZxOGJHaEN4aWNRemliNncza0twWUZOdUtBdGRjdDZGYmI3Rk54Y1hiVHIzOU1YMU04dXlWUVR0YVR6Z2xORnBIYmFnanJHd9IBkgFBVV95cUxQY1ZOVjRLc0VQTENZQ1NweXExOXN4NmJDY2QyeUpRbjg3TXJFaWVxRlU2dVZmUjB4OWVZeVF2ZGJqd2Y3ZTk1cklYNC1wUS01UXVhMDJnVTJPSHB3OEltVkZyODNqTG1tbjlGOXFYMm9MZDR0ZUNEMC1mVXZKTmY1cW5oZDYtcllDa1JHMWNaNmhMZw?oc=5"
+    },
+    {
+      "time": "El Caribe",
+      "message": "Venezuela cumple seis meses del doble sismo entre escombros e incertidumbre",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNWHpXTnNVM0lsS1lsQUZHWjFEVm05UURXanZtVjh5cnBUVUc2S1VMaWEycVl6MjVXR2pEYWJJQkN6elNKS005MkV1OENQcE1QaWUtQWdHa2lscHdKNng4ZHFobWV3X0ZwRFNpd0ZITXFNQ0pXWXVTNW5ZWU9ueHJxbkF4X1BnWVB0RV9neEJCVmQ5UjZHR3NjaVBCMWdnNFhac09vUHh5cGRPWnY4UEkzRUg3ZkpaRHRaVHltNTRQNnF4d1NrZTZkLQ?oc=5"
+    },
+    {
       "time": "EL PAÍS",
       "message": "Un nuevo temblor en Venezuela despierta el miedo de los terremotos de junio",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSV9tdnctbU03cUpCeWkyMVc2SUdKb1ZMbGRTYWpTRkhxYkp6UGczaVM1Z1VqcDN1X2Q5V1JJOWlZQ3R0SjEtbEVBWVlpZUw4QXlHbjNKNXBuXzA1ZWU2dGFhdWM1S0JwVEtWeFE4Y3NhYlVvbHd1RWFKbDNKWEZHclpQaGlMTWphbjdETU5NZC14LUVjYjlyeHdLckduX2syX0JvV19wY1RNUXF3QnNQVjNLYkpFVTA5b1HSAc4BQVVfeXFMT2dLNDJ5eVdRM0FtN25sSjdQbkhrTUJIblJZZEQxU1BBRjd1RG1HTGk4SG01cFBrdjh4d1dZdERESFh2ZGZ4R2psQ0Fqalg4UUtLcmk3ZktGQnBHU2VEZnFuX1lQQjlCVW9fdWRZSTNHeEFNbDd4YjMyVER6aXVHR253NXZxZ2tLTTVoQXFzZWN6V2V2a2xkZHJSaV92Z1VhN3ZYbjZ4TG1sRk52SjFSM3RYaElFMmFQZGNmYThwYVJsUU5uZzBGM3NDOHNoRWc?oc=5"
@@ -28,6 +38,11 @@
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOVXlsQjl4N3U1eEhORjJzR3YwbnF1UTZpVy1iRUxQZ1FSa2M0ZXd1WV8xN1J1XzB4aVBQRksteENCVXo5b1Zua0w3emFBcjhoVGd1bEU1NWZ6MDJHdk9vQll5dFVOem96SDhfRUtNUzNjRkNvR2loSzE5ZnFZenJVcUlldmkwSWlyekVZOVl4OXcwZUJtQ0s1azRxR0RJU0doelHSAaIBQVVfeXFMTkJJTUIxTng5bHV4WldVLWlOOXhKcnZ3dHR5MGxTRkJjblhZZUZIMWRQOC1zN1FBR25hNDl5SEJCblQ2UV92SnV1SjBhOGZEWFAwc2NMZWtPRGhQenFlTHYzOXozTmR0dTg2UGJCRmVuM0I2TGJ4M2JQR1J2SHNyQ011Yi1WcGR1YXo5N18yeU1HM3VYWGtpckJMM2stbVNUVGxB?oc=5"
     },
     {
+      "time": "Diario Las Américas",
+      "message": "Venezuela: Sebastián y Samuel, la historia de supervivencia tras el sismo",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOaEpwVXk1ZWREeHE1U0FwWWpYenJSUlBsS05JQTBUZF9hWlhaTVB5V3I1ZkZ0a0hVZkJCcjE1NC15UTladTJKTE9uMzlzNXRuUUFjVWNibExmSzZOVVZkZTdySTNIX01aS0w0cWJ6TXNiczR5Q3IxaGJxRlUtLXZIX0dLZkpBbGhYRFFKZ0RNM1Jib095QjVBT3JqSV9tOHdlUmFaMkNuaU1sRlZLeTJUOHY0QkdmM2hl0gG-AUFVX3lxTE4zRHgteF85QnRpLTNTNXFuUTNaOXlhUDIwWGJiZ1h2RGpPTHlpOHdHWXQyNGViMEVtMVVoU1RXQWNlNnFjdnhPZzJKYzVVNl9YZ2tISFlCYjg0UXMzWlhnM3phWHlzT3p2dVdseGhOVzVPYWRTTFNlQzJoYUl4T3NWNkpHRDFwR21fdlhUMTRVSWFJcnNZazhaTU9qQTYxdDFnX0s0Rk0yaTFRbFNDbm5lRG1BUldmbE9tVml6bXc?oc=5"
+    },
+    {
       "time": "Infobae",
       "message": "Un sismo de magnitud 4,3 sacudió Caracas y reavivó el temor en Venezuela tras el doble terremoto de junio",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxONkxTZ3lZUl93RnpzdE5GUmpMU0NOZDhNWFdIaDB5Vm9aR2RYcXBUVk82MXlyRDA0a21uWUR3dXdFOHBjQXRCTjBub3YyNEtVUHU1aTlPbS1VWmQtenREM1VaN2M2a3R3QnVPaGFhV0NmOUllSU1wSGc2NER3UFJ0VTV4NXZ0RHRDa2FLcDZHVGFjeU9INlFGZkUwR1JxUk9sa2daT3RTWFdsNUhkd1hIR0JOMGNUZWdVYjFMcVdVTGlBMTZwby14RG5yTHdFdU1Pd2xyQWJPWE0zVUhBOUNNazZocGfSAf8BQVVfeXFMTkJYdHZuazZheVlKNmlmcHpQWTJ6WmxxRk9hUEVtbHdOWU1WT1Rtcmc1ejJzRk5rdmZtQ29nNzhCY0M1M1B0N1RJWjltT0pEYmpNejNTMzNjTEp1eHRDWTNDOWw1S00yTU10X2dhSzNOMGozMWJzd1lJWjBUSGhjemo3TzdfcWxmc0tqaDhMYVJZaWxoNjhRaXI3ekFQWUdxTTJFaXpFQ0h1OWs0RmhBc3lYdkw4UnFzR1dySW1ZYUtBR0cwdXVEMjktM2NGcll2c3k1eG93TnNkaEJOdzE3eF9HNGdGNlZwY3Z1T3NtT1VsMDJlQlFVU3J6RXJ1Sm0w?oc=5"
@@ -41,21 +56,6 @@
       "time": "Telemundo Miami (51)",
       "message": "Sismo de magnitud preliminar 4.6 sacude Caracas y provoca evacuaciones",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWUV3YXUwRWljRy1MVmpkUkRPYnJERjJyeGRpSmpiSTBGQ2l6bFhYQUtvdG1obVk5OTdaNWh4ZGJncjZwWlQ5U3RyOWx1MmMzWGFCZGpvMmxrdHdJam11bVRLcWlnQkh5LURCaHFlUmNpOGIzS3VwdzFSSnM3ME41d3EtV29nSlB6VmVMOVF5OUFhVGxDYXVOOEprQ01RblVkazJBcUVpcEdidG1iTjVoY1N5dE1SQdIBvgFBVV95cUxOTVpfQ0htcEFGMkFQTVd5R1I3QnVKWjN2QWJKem1zQTBHellaSzA3cW5scXUyR1c5TFAtblZJaVFjOHFWTGExaXMxaDg0UzFlMTdMZFp1S3JKSWdVVkFGeWlYWFFOd0VEVFNGQjA2eTR2Y0hkZGJHM2xpQTR1Q2x0dFpjVGNNd20wX2FzNE1LdWZ2MERKWkVWbThMZVpEZlB0TlJMNDdVN1BDR1g4VHFkT19IZWw0SVRvV2RjVk9R?oc=5"
-    },
-    {
-      "time": "Telemundo",
-      "message": "Un sismo de magnitud 4.6 con epicentro cerca de Caracas sacude partes de Venezuela",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNQUJKMlBkU2lScE1HcmtrU3FSZGRqUmdncWd1RXdUWGNNVWNsSHp1c0dQMWt3TjFTVWt5MnlQaUlGRDB3d0ZaaDZvMFlvYmxTa19Fcm5XdmxNYy1TVmpzdEF4SWpUT1d1LVAyZzFhZXJyeVVjdjZxYi1XQ05FQVJNTEFsZzM5R1BDeERzN0RKajZiY2Myb1VFTFZKTXNMbTh0WC1XVXg0cE9nZTVIR2U3bWxKT09ZNm9yZ1ZZcUFOOWZPa1hWdTBGTmk1WWZlTVFQNHl1c1lPQlktampCOFJwNFJ3UQ?oc=5"
-    },
-    {
-      "time": "El Diario Venezuela",
-      "message": "Sismo de magnitud 4,3 al norte de Naiguatá se sintió en varios estados de Venezuela",
-      "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE16YUFVbEhYcU5pZGR3d29VUXlVY0JZWFhrZXktUWJMb0g5aVRuam1qNUNrR3FHQW1rMDlKRHhRdkhoYWI1dU54NG4xeDc4d2NDRnhQWVduc3dZb2NHamc?oc=5"
-    },
-    {
-      "time": "NTN24",
-      "message": "Funvisis reporta cuatro sismos en el oriente de Venezuela",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOaUNLNXVidnk4Z0I1VHVOVXdGckNfUXFSWGZnR1FWWEJPNmo4Z1VTZG1ENFN0YVIzMmhjb3ZWSDRWbXptR3YzWkJ6SmE1ZnlQcjJjZTVWaERKRTM5ZHUzai1laXpKQXFDSEZ0TEx1SWMwQ2ZqSGszYlpJcUNyelJCc2pFcFdCU2tfalVoOTBGSHhYaTV0TEZ6dzd3Y1g5ZDVoaGlhQ05Zc0w0d9IBqgFBVV95cUxQQmxCbllyZ3NoSWRGLVdnWTNwNFZGMklSczlJT2t5U0Y3QU8zN1VfX2hEcWMyNGZMam5zSTlLWkdoa09TamNkOVF1ODB4cTNEand2aDg3Nml0bnA4a1dsT1ZtN2stRWU2bDA2ZE01cG53aW8tbVRuRlR1LTFBRHplc05pSVFYbi1zdWVuRFlBaUhuTERaeWJtWTFvNUdZcXlkaWUzMUxDZ2E3UQ?oc=5"
     }
   ]
 }
